@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Demonstração fictícia de site para uma loja de produtos pet.">
+  <title>Casa da Ração | Demonstração</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="demo-banner">PROJETO DEMONSTRATIVO • MARCA E PRODUTOS FICTÍCIOS</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Casa da Ração, início">
+      <span class="brand-icon">🐾</span>
+      <span>casa<span class="brand-accent">da</span>ração<small> carinho em cada cuidado</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#inicio">Início</a><a href="#produtos">Produtos</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a>
+    </nav>
+    <a class="header-cta" href="#produtos">Ver produtos <span>→</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <span class="eyebrow"><span></span> TUDO PARA SEU MELHOR AMIGO</span>
+        <h1>seu melhor amigo merece o melhor.<em></em></h1>
+        <p>Uma seleção especial de rações, petiscos e acessórios para deixar a rotina do seu pet ainda melhor.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#produtos">Explorar produtos <span>↗</span></a><a class="text-link" href="#sobre">Conheça a loja</a></div>
+        <div class="hero-note"><span>✓</span> Produtos para cães e gatos <span>✓</span> Atendimento próximo</div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-circle"></div>
+        <div class="hero-emoji" aria-label="Ilustração de cachorro">🐶</div>
+        <div class="floating-card"><span>♡</span><div><strong>Amor que alimenta</strong><small>Todo dia, em cada detalhe</small></div></div>
+        <div class="paw paw-one">🐾</div><div class="paw paw-two">🐾</div>
+      </div>
+    </section>
+
+    <section class="benefits" aria-label="Benefícios">
+      <div><span>🥣</span><p><strong>Alimentação</strong><small>Opções para cada fase</small></p></div>
+      <div><span>🦴</span><p><strong>Petiscos</strong><small>Pequenas grandes alegrias</small></p></div>
+      <div><span>🎾</span><p><strong>Acessórios</strong><small>Mais diversão e conforto</small></p></div>
+      <div><span>💚</span><p><strong>Cuidado</strong><small>Seu pet em primeiro lugar</small></p></div>
+    </section>
+
+    <section class="products-section" id="produtos">
+      <div class="section-heading">
+        <div><span class="eyebrow">NOSSA SELEÇÃO</span><h2>Favoritos dos <em>pets.</em></h2></div>
+        <p>Produtos ilustrativos para apresentar como um catálogo poderia funcionar.</p>
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-category="todos">Todos</button>
+        <button class="filter" data-category="racao">Rações</button>
+        <button class="filter" data-category="petisco">Petiscos</button>
+        <button class="filter" data-category="acessorio">Acessórios</button>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <article class="product-card" data-category="racao">
+          <div class="product-image bg-peach"><span class="product-tag">DESTAQUE</span><span class="product-emoji">🥫</span></div>
+          <div class="product-info"><small>ALIMENTAÇÃO • CÃES</small><h3>Ração sabor carne</h3><p>Alimento completo para o dia a dia.</p><div class="product-bottom"><strong>R$ 89,90</strong><button class="add-button" data-name="Ração sabor carne">Adicionar +</button></div></div>
+        </article>
+        <article class="product-card" data-category="racao">
+          <div class="product-image bg-green"><span class="product-emoji">🐱</span></div>
+          <div class="product-info"><small>ALIMENTAÇÃO • GATOS</small><h3>Ração para gatos</h3><p>Uma opção ilustrativa para seu catálogo.</p><div class="product-bottom"><strong>R$ 74,90</strong><button class="add-button" data-name="Ração para gatos">Adicionar +</button></div></div>
+        </article>
+        <article class="product-card" data-category="petisco">
+          <div class="product-image bg-yellow"><span class="product-emoji">🦴</span></div>
+          <div class="product-info"><small>PETISCOS • CÃES</small><h3>Petisco crocante</h3><p>Um agrado para momentos especiais.</p><div class="product-bottom"><strong>R$ 19,90</strong><button class="add-button" data-name="Petisco crocante">Adicionar +</button></div></div>
+        </article>
+        <article class="product-card" data-category="acessorio">
+          <div class="product-image bg-blue"><span class="product-emoji">🎾</span></div>
+          <div class="product-info"><small>ACESSÓRIOS • CÃES</small><h3>Brinquedo divertido</h3><p>Mais brincadeiras para a rotina.</p><div class="product-bottom"><strong>R$ 24,90</strong><button class="add-button" data-name="Brinquedo divertido">Adicionar +</button></div></div>
+        </article>
+      </div>
+      <p class="catalog-note">Preços, descrições e itens acima são fictícios e servem apenas para demonstrar o layout.</p>
+      <div class="cart-status" id="cartStatus" role="status" aria-live="polite">Nenhum produto selecionado.</div>
+    </section>
+
+    <section class="about-section" id="sobre">
+      <div class="about-visual"><div class="about-blob">🐕‍🦺</div><span class="about-sticker">FEITO COM<br>CARINHO ♡</span></div>
+      <div class="about-copy"><span class="eyebrow">QUEM SOMOS</span><h2>Seu pet merece o <em>melhor cuidado.</em></h2><p>Este espaço apresenta uma proposta visual para uma loja pet: informações claras, catálogo organizado e um caminho simples para o cliente entrar em contato.</p><a class="text-link" href="#contato">Fale com a equipe →</a></div>
+    </section>
+
+    <section class="contact-section" id="contato">
+      <div><span class="eyebrow">VAMOS CONVERSAR?</span><h2>O próximo pet feliz pode ser o seu.</h2><p>Esta é uma demonstração. Os dados reais de endereço, telefone e atendimento devem ser inseridos somente após aprovação do estabelecimento.</p></div>
+      <a class="button button-light" href="mailto:contato@exemplo.com?subject=Exemplo%20de%20contato">Contato demonstrativo ↗</a>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-icon">🐾</span><span>casa<span class="brand-accent">da</span>ração<small> carinho em cada cuidado</small></span></a><span>Layout conceitual • Não representa um comércio oficial</span><a href="#inicio">Voltar ao topo ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>

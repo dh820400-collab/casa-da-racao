@@ -1,0 +1,17 @@
+# Casa da Ração — demonstração fictícia
+
+## Como abrir no Windows
+1. Extraia o arquivo ZIP.
+2. Abra a pasta `casa_da_racao_demo`.
+3. Dê dois cliques em `index.html` para abrir no navegador.
+
+## Como editar
+Abra a pasta no Visual Studio Code:
+- `index.html`: estrutura e textos.
+- `style.css`: cores, fontes, tamanhos e layout.
+- `script.js`: menu, filtros e interação demonstrativa dos produtos.
+
+## Importante
+Este é um protótipo conceitual. A marca, os textos, os produtos, os preços e o contato são fictícios.
+Não representa o site oficial de nenhuma empresa. Antes de apresentar ou publicar como site de um comércio real, obtenha autorização e substitua os dados demonstrativos por informações aprovadas pelo responsável.
+O botão de contato usa um endereço de exemplo e não é um canal real de atendimento.
